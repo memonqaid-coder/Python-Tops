@@ -1,36 +1,36 @@
 st = "Sun rises in East ss"
 
 
-print(len(st))
-print(st.lower())
-print(st.casefold())
-print(st.lower()==st.lower())
+# print(len(st))
+# print(st.lower())
+# print(st.casefold())
+# print(st.lower()==st.lower())
 
-print(st.upper())
-print(st.title())
-print(st.capitalize())
+# print(st.upper())
+# print(st.title())
+# print(st.capitalize())
 
-print(st.strip())
+# print(st.strip())
 
-print(st.replace("s",""))
+# print(st.replace("s",""))
 
-print(st.find("sdds"))
+# print(st.find("sdds"))
 
 print(st.startswith("Sun"))
-print(st.endswith("ab"))
+# print(st.endswith("ab"))
 
-print(st.split(" "))
+#print(st.split(" "))
 
-k = "a bcd"
-l = ['a','b','c','d']
-print("".join(k))
+#k = "a bcd"
+#l = ['a','b','c','d']
+#print("".join(k))
 
 
 # print("dfd2".isalpha())
 # print("233ree".isdigit())
 # print("ewew@!@".isalnum())
 
-print("abcdefgh".zfill(10))
+#print("abcdefgh".zfill(10))
 # print("abc".center(11,'*'))
 
 # "ss East in rises sun"
